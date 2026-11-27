@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TORQUE | Strength gym (concept design)</title>
+<meta name="description" content="TORQUE is a concept website for a strength gym. A design draft by KAVREN, not a real gym.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%232f5bff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="s.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#top">TORQUE</a><nav><a href="#rules">Method</a><a href="#programs">Programs</a><a href="#plans">Plans</a><a class="btn sm" href="#join">Join</a></nav></header>
+
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true"><span>TORQUE</span></div>
+  <div class="hero__in">
+    <p class="tag">Strength gym / Concept draft</p>
+    <h1>BUILD<br>WHAT <em>HOLDS.</em></h1>
+    <p class="lead">Barbells, racks and coaches who count your reps. No mirrors-and-selfies floor. Just iron and a plan.</p>
+    <div class="cta"><a class="btn" href="#join">Start free week</a><a class="btn ghost" href="#rules">The method</a></div>
+  </div>
+  <div class="bell" aria-hidden="true"><div class="bell__rot" id="bell">
+    <div class="bar"></div>
+    <div class="pl pl--l1"><i></i><i></i><i></i><i></i></div><div class="pl pl--l2"><i></i><i></i><i></i><i></i></div><div class="pl pl--l3"><i></i><i></i><i></i></div>
+    <div class="pl pl--r1"><i></i><i></i><i></i><i></i></div><div class="pl pl--r2"><i></i><i></i><i></i><i></i></div><div class="pl pl--r3"><i></i><i></i><i></i></div>
+  </div></div>
+  <div class="hero__stats"><div><b>24/7</b><span>Open access</span></div><div><b>1:8</b><span>Coach ratio</span></div><div><b>14</b><span>Racks</span></div></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>SQUAT / PRESS / PULL / HINGE / CARRY / SQUAT / PRESS / PULL / HINGE / CARRY / </span><span>SQUAT / PRESS / PULL / HINGE / CARRY / SQUAT / PRESS / PULL / HINGE / CARRY / </span></div></div>
+
+<section class="rules" id="rules">
+  <div class="rules__pin">
+    <div class="rules__l">
+      <p class="tag">The method</p>
+      <div class="big"><span id="reps">000</span><small>reps logged</small></div>
+      <div class="barwrap"><div class="barfill" id="rfill"></div></div>
+    </div>
+    <div class="rules__r">
+      <article class="rule" data-i="0"><span>01</span><h2>Lift heavy.</h2><p>Progressive overload on five core lifts. Every session has a number to beat.</p></article>
+      <article class="rule" data-i="1"><span>02</span><h2>Log everything.</h2><p>Your coach writes down every set. Nothing is guessed, so nothing stalls.</p></article>
+      <article class="rule" data-i="2"><span>03</span><h2>Recover on purpose.</h2><p>Deload weeks are built in. Strong people are rested people.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="progs" id="programs">
+  <div class="progs__pin">
+    <h2 class="progs__h">Pick your<br>program.</h2>
+    <div class="track" id="track">
+      <article class="card c1"><span>P1</span><h3>FOUNDATION</h3><p>Six weeks to learn the big lifts with a coach on every set.</p><ul><li>3 days a week</li><li>Technique first</li><li>Small group</li></ul></article>
+      <article class="card c2"><span>P2</span><h3>STRENGTH</h3><p>Linear progress on squat, bench, deadlift and press. Numbers go up.</p><ul><li>4 days a week</li><li>Logged lifts</li><li>Monthly test day</li></ul></article>
+      <article class="card c3"><span>P3</span><h3>HYBRID</h3><p>Strength and conditioning together for people who also run, ride or play.</p><ul><li>5 days a week</li><li>Engine blocks</li><li>Mobility built in</li></ul></article>
+      <article class="card c4"><span>P4</span><h3>OPEN FLOOR</h3><p>Use the racks any hour, any day. Bring your own plan.</p><ul><li>24/7 access</li><li>14 racks</li><li>No contract</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <p class="tag">Plans</p><h2>Simple pricing.</h2>
+  <div class="pgrid">
+    <div class="plan"><h3>Floor</h3><div class="pr"><b>600</b> EGP / mo</div><ul><li>24/7 floor access</li><li>All racks and plates</li><li>Locker room</li></ul><a class="btn ghost" href="#join">Choose</a></div>
+    <div class="plan hot"><em>Most picked</em><h3>Coached</h3><div class="pr"><b>1,400</b> EGP / mo</div><ul><li>Everything in Floor</li><li>Program of your choice</li><li>Coach logs your lifts</li><li>Monthly test day</li></ul><a class="btn" href="#join">Choose</a></div>
+    <div class="plan"><h3>Private</h3><div class="pr"><b>3,200</b> EGP / mo</div><ul><li>One-to-one coaching</li><li>Nutrition check-ins</li><li>Priority rack time</li></ul><a class="btn ghost" href="#join">Choose</a></div>
+  </div>
+  <p class="fine">Sample plans and prices for a design concept.</p>
+</section>
+
+<section class="join" id="join">
+  <h2>YOUR FIRST<br>WEEK IS ON US.</h2>
+  <form id="jf" novalidate>
+    <label>Name<input placeholder="Your name"></label>
+    <label>Goal<select><option>Get stronger</option><option>Learn the lifts</option><option>Lose fat, keep muscle</option><option>Train for a sport</option></select></label>
+    <button class="btn" type="submit">Claim free week</button>
+    <p class="note" id="note">Demo form. Nothing is sent or saved.</p>
+  </form>
+</section>
+<footer><span class="logo">TORQUE</span><p>A concept design by KAVREN. TORQUE is not a real gym and this is not a client commission. Names, plans and prices are placeholders.</p></footer>
+<script src="s.js"></script>
+</body>
+</html>
